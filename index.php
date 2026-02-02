@@ -6,3 +6,4 @@ use App\Calculadora;
 
 $calc = new Calculadora();
 echo $calc->sumar(2, 3);
+echo "\n";
